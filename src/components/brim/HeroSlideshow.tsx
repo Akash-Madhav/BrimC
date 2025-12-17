@@ -1,18 +1,22 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import mini_led_clock from '../../assets/mini_LED_ss.jpeg';
+import jumbo_led_clock from '../../assets/JUMBO_LEC_ss.jpeg';
+import calendar_clock from '../../assets/cal_ss.jpeg';
+
 
 const products = [
   {
     name: 'Mini LED Clock',
-    image: 'https://images.unsplash.com/photo-1756923163710-20000e50e872?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwTEVEJTIwY2xvY2slMjB3YWxsfGVufDF8fHx8MTc2NTg5ODk1OHww&ixlib=rb-4.1.0&q=80&w=1080'
+    image: mini_led_clock
   },
   {
     name: 'Jumbo LED Clock',
-    image: 'https://images.unsplash.com/photo-1761132304153-b1a74dca3b88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjBMRUQlMjBjbG9ja3xlbnwxfHx8fDE3NjU4OTg5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080'
+    image: jumbo_led_clock
   },
   {
     name: 'Calendar Clock',
-    image: 'https://images.unsplash.com/photo-1641567535859-c58187ac4954?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVjdHJvbmljJTIwY2FsZW5kYXIlMjBjbG9ja3xlbnwxfHx8fDE3NjU4OTg5NTl8MA&ixlib=rb-4.1.0&q=80&w=1080'
+    image: calendar_clock
   }
 ];
 
